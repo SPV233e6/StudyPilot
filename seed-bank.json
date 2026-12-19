@@ -1,0 +1,2055 @@
+[
+  {
+    "id": 1,
+    "chapter": "1.1 人工智能的起源和定义",
+    "time": "03:28",
+    "type": "多选题",
+    "question": "人工智能具有( )。",
+    "options": [
+      "A、普适性",
+      "B、迁移性",
+      "C、渗透性"
+    ],
+    "answer": "A、B、C",
+    "result": "系统显示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统显示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 2,
+    "chapter": "1.2 人工智能的流派",
+    "time": "06:20",
+    "type": "判断题",
+    "question": "行为主义认为只要实现指物功能，就可以认为具有智能了。",
+    "options": [
+      "A、对",
+      "B、错"
+    ],
+    "answer": "A、对",
+    "result": "系统显示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统显示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 3,
+    "chapter": "2.1 知识与知识表示的概念（播放器标为 3.1）",
+    "time": "05:05",
+    "type": "多选题",
+    "question": "知识的特性有哪些",
+    "options": [
+      "A、知识的特性有哪些",
+      "B、不确定性",
+      "C、可表示性",
+      "D、可利用性"
+    ],
+    "answer": "A、B、C、D",
+    "result": "系统显示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统显示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 4,
+    "chapter": "2.2 产生式表示法（播放器标为 3.2）",
+    "time": "05:01",
+    "type": "判断题",
+    "question": "产生式只能表示精准的知识，不能表示不精确的知识。( )",
+    "options": [
+      "A、对",
+      "B、错"
+    ],
+    "answer": "B、错",
+    "result": "系统显示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统显示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 5,
+    "chapter": "2.3 框架表示法（播放器标为 3.3）",
+    "time": "00:51",
+    "type": "判断题",
+    "question": "框架表示法是一种结构化的知识表示方法。( )",
+    "options": [
+      "A、对",
+      "B、错"
+    ],
+    "answer": "A、对",
+    "result": "系统显示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统显示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 6,
+    "chapter": "2.4 状态空间表示法（播放器标为 3.4）",
+    "time": "02:19",
+    "type": "单选题",
+    "question": "以下哪个不是状态空间的要点( )",
+    "options": [
+      "A、状态",
+      "B、操作算子",
+      "C、状态空间方法",
+      "D、路径"
+    ],
+    "answer": "D、路径",
+    "result": "系统显示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统显示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 7,
+    "chapter": "2.6 专家系统工具（播放器标为 9.5）",
+    "time": "03:00",
+    "type": "多选题",
+    "question": "专家系统的结构包括以下哪几部分( )",
+    "options": [
+      "A、推理机",
+      "B、知识库",
+      "C、解释器",
+      "D、动态数据库"
+    ],
+    "answer": "A、B、C、D",
+    "result": "系统显示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统显示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 8,
+    "chapter": "2.7 推理方法（播放器标为 9.2）",
+    "time": "02:40",
+    "type": "判断题",
+    "question": "依据推理方向，推理一般分为正向推理和逆向推理。( )",
+    "options": [
+      "A、对",
+      "B、错"
+    ],
+    "answer": "A、对",
+    "result": "系统显示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统显示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 9,
+    "chapter": "2.8 一个简单的专家系统（播放器标为 9.3）",
+    "time": "03:13",
+    "type": "判断题",
+    "question": "规则可以表示知识。( )",
+    "options": [
+      "A、对",
+      "B、错"
+    ],
+    "answer": "A、对",
+    "result": "系统显示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统显示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 10,
+    "chapter": "2.9 非确定性推理（播放器标为 9.4）",
+    "time": "03:34",
+    "type": "多选题",
+    "question": "解决非确定性推理问题需要解决一下哪些问题( )",
+    "options": [
+      "A、事实的表示",
+      "B、规则的表示",
+      "C、逻辑运算",
+      "D、规则运算"
+    ],
+    "answer": "A、B、C、D",
+    "result": "系统显示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统显示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 11,
+    "chapter": "2.10 专家系统工具（播放器标为 9.5）",
+    "time": "02:11",
+    "type": "判断题",
+    "question": "专家系统工具分为骨架型专家系统工具和语言性工具。( )",
+    "options": [
+      "A、对",
+      "B、错"
+    ],
+    "answer": "A、对",
+    "result": "系统显示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统显示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 12,
+    "chapter": "2.12 经典概念理论（播放器标为 2.1）",
+    "time": "00:47",
+    "type": "多选题",
+    "question": "定义概念的理论有哪些",
+    "options": [
+      "A、概念的经典理论",
+      "B、概念的原型理论",
+      "C、样例理论",
+      "D、知识理论"
+    ],
+    "answer": "A、B、C、D",
+    "result": "系统显示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统显示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 13,
+    "chapter": "2.13 数理逻辑（播放器标为 2.2）",
+    "time": "12:48",
+    "type": "判断题",
+    "question": "通过定义逻辑联结词将命题符号化，可以在命题范围内进行推理和计算。",
+    "options": [
+      "A、对",
+      "B、错"
+    ],
+    "answer": "A、对",
+    "result": "系统显示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统显示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 15,
+    "chapter": "1.3 绪论章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "人工智能的含义最早由一位科学家于1950年提出，并且同时提出一个机器智能的测试模型，请问这个科学家是( )",
+    "options": [
+      "A.明斯基",
+      "B.扎德",
+      "C.图灵",
+      "D.冯.诺依曼"
+    ],
+    "answer": "C.图灵",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 16,
+    "chapter": "1.3 绪论章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "人工智能的目的是让机器能够( )，以实现某些脑力劳动的机械化",
+    "options": [
+      "A.具有完全的智能",
+      "B.和人脑一样考虑问题",
+      "C.完全代替人",
+      "D.模拟、延伸和扩展人的智能"
+    ],
+    "answer": "D.模拟、延伸和扩展人的智能",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 17,
+    "chapter": "1.3 绪论章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "人工智能诞生于什么地方?( )",
+    "options": [
+      "A.Dartmouth",
+      "B.London",
+      "C.New York",
+      "D.Las Vegas"
+    ],
+    "answer": "A.Dartmouth",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 18,
+    "chapter": "1.3 绪论章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "人工智能诞生于哪一年?( )",
+    "options": [
+      "A.1955",
+      "B.1957",
+      "C.1956",
+      "D.1965"
+    ],
+    "answer": "C.1956",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 19,
+    "chapter": "1.3 绪论章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "AI的英文缩写是( )",
+    "options": [
+      "A.Automatic Intelligence",
+      "B.Artifical Intelligence",
+      "C.Automatice Information",
+      "D.Artifical Informatio"
+    ],
+    "answer": "B.Artifical Intelligence",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 23,
+    "chapter": "2.5 第三章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "知识的基本单位是( )",
+    "options": [
+      "A.单词",
+      "B.语义",
+      "C.概念",
+      "D.语法"
+    ],
+    "answer": "C.概念",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 24,
+    "chapter": "2.5 第三章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "从已知事实出发，通过规则库求得结论的产生式系统的推理方式是( )",
+    "options": [
+      "A.正向推理",
+      "B.反向推理",
+      "C.双向推理"
+    ],
+    "answer": "A.正向推理",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 25,
+    "chapter": "2.5 第三章测试",
+    "time": "",
+    "type": "章节测试[判断题]",
+    "question": "如果晴天我可能去爬小珠山的产生式规则:IF晴天THEN爬小珠山(0.1)。( )",
+    "options": [],
+    "answer": "错",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 26,
+    "chapter": "2.5 第三章测试",
+    "time": "",
+    "type": "章节测试[判断题]",
+    "question": "知识是对生活中常识的表示，是确定而真实的。( )",
+    "options": [],
+    "answer": "错",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 31,
+    "chapter": "2.11 第九章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "专家系统是一个复杂的智能软件，它处理的对象是用符号表示的知识，处理的过程是( )的过程",
+    "options": [
+      "A.思考",
+      "B.回溯",
+      "C.推理",
+      "D.递归"
+    ],
+    "answer": "C.推理",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 32,
+    "chapter": "2.11 第九章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "下列关于不确定性推理过程的叙述错误的是( )",
+    "options": [
+      "A.不确定性推理过程是从不确定的事实出发",
+      "B.不确定性推理过程最终能够推出确定的结论",
+      "C.不确定性推理过程是运用不确定的知识",
+      "D.不确定性推理过程最终推出不确定性的结论"
+    ],
+    "answer": "B.不确定性推理过程最终能够推出确定的结论",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 33,
+    "chapter": "2.11 第九章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "专家系统的正向推理是以( )作为出发点，按照--定的策略，应用知识库中的知识，推断出结论的过程",
+    "options": [
+      "A.需要解决的问题",
+      "B.已知事实",
+      "C.证明结论",
+      "D.表示目标的谓词或命题"
+    ],
+    "answer": "B.已知事实",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 34,
+    "chapter": "2.11 第九章测试",
+    "time": "",
+    "type": "章节测试[判断题]",
+    "question": "专家系统模拟人类专家的知识和经验解决特定领域的问题，实现了人工智能从理论研究走向实际应用。( )",
+    "options": [],
+    "answer": "对",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "time": "04:20",
+    "chapter": "2.14 集合论",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "result": "系统提示：恭喜你，答对了！",
+    "answer": "A.对",
+    "question": "在一个具体问题中，如果涉及的集合都是某个集合的子集，则称该集合为全集。",
+    "id": 38,
+    "type": "判断题",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "question": "样例理论认为概念可以由一个对象样例或原型来代表。",
+    "answer": "B.错",
+    "result": "系统提示：恭喜你，答对了！",
+    "chapter": "2.15 概念的现代表示理论",
+    "id": 39,
+    "type": "判断题",
+    "time": "04:10",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 41,
+    "chapter": "2.16 第二章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "命题是可以判断真假的( )",
+    "options": [
+      "A.祈使句",
+      "B.疑问句",
+      "C.感叹句",
+      "D.陈述句"
+    ],
+    "answer": "D.陈述句",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 42,
+    "chapter": "2.16 第二章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "下述( )不是人工智能中常用的知识格式化表示方法",
+    "options": [
+      "A.框架表示法",
+      "B.产生式表示法",
+      "C.语义网络表示法",
+      "D.形象描写表示法"
+    ],
+    "answer": "D.形象描写表示法",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 43,
+    "chapter": "2.16 第二章测试",
+    "time": "",
+    "type": "章节测试[多选题]",
+    "question": "概念定义的三部分组成( )",
+    "options": [
+      "A.概念的符号表示",
+      "B.概念的内涵表示",
+      "C.概念的谓词表示",
+      "D.概念的外延表示"
+    ],
+    "answer": "A.概念的符号表示；B.概念的内涵表示；D.概念的外延表示",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 44,
+    "chapter": "2.16 第二章测试",
+    "time": "",
+    "type": "章节测试[多选题]",
+    "question": "概念的三个功能( )",
+    "options": [
+      "A.指物",
+      "B.指名",
+      "C.指心",
+      "D.指代"
+    ],
+    "answer": "A.指物；B.指名；C.指心",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 45,
+    "chapter": "2.16 第二章测试",
+    "time": "",
+    "type": "章节测试[多选题]",
+    "question": "新概念表示理论包括( )",
+    "options": [
+      "A.假设理论",
+      "B.原型理论",
+      "C.样例理论",
+      "D.知识理论"
+    ],
+    "answer": "B.原型理论；C.样例理论；D.知识理论",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 46,
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "time": "01:25",
+    "chapter": "3.1 知识图谱",
+    "answer": "A.对",
+    "result": "系统提示：恭喜你，答对了！",
+    "type": "判断题",
+    "question": "知识图谱是一种揭示实体之间关系的语义网络。( )",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "result": "系统提示：恭喜你，答对了！",
+    "chapter": "3.2 本体知识表示",
+    "answer": "A.对",
+    "id": 49,
+    "question": "本体表达了概念的结构、概念之间的关系等实体的固有特征。( )",
+    "time": "00:41",
+    "type": "判断题",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 51,
+    "result": "系统提示：恭喜你，答对了！",
+    "time": "07:26",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "chapter": "3.3 万维网知识表示",
+    "question": "XML语言的标签不固定，可根据需要进行扩展。( )",
+    "answer": "A.对",
+    "type": "判断题",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "options": [
+      "A.结构化数据",
+      "B.半结构化数据",
+      "C.非结构化数据"
+    ],
+    "id": 53,
+    "type": "多选题",
+    "question": "知识图谱的数据来源有哪些( )",
+    "time": "01:11",
+    "result": "系统提示：恭喜你，答对了！",
+    "chapter": "3.4 知识图谱构建",
+    "answer": "ABC：结构化数据、半结构化数据、非结构化数据",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "question": "ownthink开源了史上最大规模的中文知识图谱。( )",
+    "id": 54,
+    "type": "判断题",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "chapter": "3.5 知识图谱的现状及发展",
+    "answer": "A.对",
+    "result": "系统提示：恭喜你，答对了！",
+    "time": "01:21",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 55,
+    "chapter": "3.6 知识图谱章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "知识图谱首次由( )发布，他们应用知识图谱技术极大提升了搜索引擎返回结果的价值。",
+    "options": [
+      "A.百度",
+      "B.微软",
+      "C.阿里",
+      "D.谷歌"
+    ],
+    "answer": "D.谷歌",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 56,
+    "chapter": "3.6 知识图谱章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "知识图谱从人工智能中的( )流派发展而来。",
+    "options": [
+      "A.符号主义",
+      "B.认知主义",
+      "C.联结主义",
+      "D.行为主义"
+    ],
+    "answer": "A.符号主义",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 57,
+    "chapter": "3.6 知识图谱章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "在知识图谱中，以下哪项不是其主要组成部分?( )",
+    "options": [
+      "A.实体",
+      "B.关系",
+      "C.属性",
+      "D.算法"
+    ],
+    "answer": "D.算法",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 58,
+    "chapter": "3.6 知识图谱章测试",
+    "time": "",
+    "type": "章节测试[判断题]",
+    "question": "知识图谱通常是由三元组构成的网络。( )",
+    "options": [],
+    "answer": "对",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 59,
+    "chapter": "3.6 知识图谱章测试",
+    "time": "",
+    "type": "章节测试[判断题]",
+    "question": "知识融合是高层次的知识组织，使来自不同知识源的知识在同一框架规范下进行异构数据整合、消歧、加工、推理验证、更新。( )",
+    "options": [],
+    "answer": "对",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "answer": "ABC：正向搜索、逆向搜索、双向搜索",
+    "chapter": "4.1 图搜索策略",
+    "time": "03:57",
+    "options": [
+      "A.正向搜索",
+      "B.逆向搜索",
+      "C.双向搜索"
+    ],
+    "type": "多选题",
+    "result": "回看后重新提交，系统提示：恭喜你，答对了！",
+    "question": "搜索策略按照搜索方向可以分为什么( )",
+    "answer_label": "正确答案：",
+    "id": 60,
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "回看后重新提交，系统提示：恭喜你，答对了！"
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "question": "只要存在最优解，宽度优先能保证最终找到由起始节点到目标节点的最短路径的解。( )",
+    "result": "系统提示：恭喜你，答对了！",
+    "answer": "A.对",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "time": "05:59",
+    "type": "判断题",
+    "chapter": "4.2 盲目搜索",
+    "id": 61,
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "result": "系统提示：恭喜你，答对了！",
+    "chapter": "4.3 启发式搜索",
+    "id": 64,
+    "type": "判断题",
+    "time": "02:45",
+    "answer": "A.对",
+    "question": "启发性信息的功能越强，扩展的无用节点越少。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "type": "判断题",
+    "question": "问题规约中的等价变换指如果一个问题P可以规约为一组子问题,只要有一个子问题有解,原问题有解，所有子问题都无解，原问题才无解。( )",
+    "time": "01:44",
+    "id": 66,
+    "result": "系统提示：恭喜你，答对了！",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "chapter": "4.4 问题规约",
+    "answer": "A.对",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "time": "09:25",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "result": "系统提示：恭喜你，答对了！",
+    "question": "α-β剪枝算法基本思想是利用已经搜索过的状态对搜索进行剪枝，以提高搜索效率。( )",
+    "id": 67,
+    "chapter": "4.5 博弈搜索",
+    "answer": "A.对",
+    "type": "判断题",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 68,
+    "chapter": "4.6 搜索算法章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "搜索算法，根据其是否使用与问题本身有关的知识，分为盲目搜索和( )",
+    "options": [
+      "A.启发式搜索",
+      "B.图搜索",
+      "C.博弈搜索",
+      "D.遗传算法"
+    ],
+    "answer": "A.启发式搜索",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 69,
+    "chapter": "4.6 搜索算法章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "如果问题存在最优解，下面几种搜索算法中，( )必然可以得到最优解。",
+    "options": [
+      "A.广度优先搜索",
+      "B.深度优先搜索",
+      "C.有界深度优先搜索",
+      "D.启发式搜索"
+    ],
+    "answer": "A.广度优先搜索",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 70,
+    "chapter": "4.6 搜索算法章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "在搜索过程中引入与问题本身有关的知识，减少搜索范围，称为( )。",
+    "options": [
+      "A.深度优先搜索",
+      "B.宽度优先搜索",
+      "C.博弈搜索",
+      "D.启发式搜索"
+    ],
+    "answer": "D.启发式搜索",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 71,
+    "chapter": "4.6 搜索算法章测试",
+    "time": "",
+    "type": "章节测试[判断题]",
+    "question": "宽度优先搜索整个搜索过程中根据题目信息动态调整搜索策略。( )",
+    "options": [],
+    "answer": "错",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 73,
+    "time": "02:00",
+    "type": "判断题",
+    "chapter": "5.1 群智能算法产生的背景",
+    "question": "群智能是由简单个体组成的群落与环境以及个体之间的互动行为。( )",
+    "answer": "A.对",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "result": "系统提示：恭喜你，答对了！",
+    "time": "11:08",
+    "id": 75,
+    "chapter": "5.2 遗传算法",
+    "question": "遗传算法的变异包括( )",
+    "answer": "ABC：位点变异、逆转变异、插入变异",
+    "type": "多选题",
+    "options": [
+      "A.位点变异",
+      "B.逆转变异",
+      "C.插入变异"
+    ],
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 77,
+    "chapter": "5.3 粒子群优化算法",
+    "time": "01:00",
+    "type": "判断题",
+    "question": "粒子群优化算法将每个个体看作n维搜索空间中一个有体积质量的粒子。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "B：错",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 78,
+    "chapter": "5.4 蚁群算法",
+    "time": "02:46",
+    "type": "判断题",
+    "question": "信息素规则指越靠近食物播撒的信息素越多，越离开食物播撒的信息素越少。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "A：对",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 80,
+    "chapter": "5.5 群智能算法章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "下面对遗传算法的特点描述不正确的是( )",
+    "options": [
+      "A.遗传算法是一个随机搜索算法。",
+      "B.遗传算法不能并行求解。",
+      "C.交叉对于一个群体保持多样性有好处，总以一定的概率发生交叉。",
+      "D.遗传算法用选择、交叉、变异算子进行解空间搜索。"
+    ],
+    "answer": "B.遗传算法不能并行求解。",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 81,
+    "chapter": "5.5 群智能算法章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "粒子群优化算法(PSO)的灵感主要来源于哪种自然现象?( )",
+    "options": [
+      "A.海洋生物的迁徙",
+      "B.鸟群的觅食行为",
+      "C.蜜蜂的采蜜行为",
+      "D.细菌的群体运动"
+    ],
+    "answer": "B.鸟群的觅食行为",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 82,
+    "chapter": "5.5 群智能算法章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "下列关于遗传算法基本流程的描述，正确的顺序是( )",
+    "options": [
+      "A.初始化种群 适应度评价 交叉 变异 选择",
+      "B.初始化种群 适应度评价 选择 交叉 变异",
+      "C.初始化种群 交叉 适应度评价 选择 变异",
+      "D.初始化种群 变异 适应度评价 选择 交叉"
+    ],
+    "answer": "B.初始化种群 适应度评价 选择 交叉 变异",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 83,
+    "chapter": "5.5 群智能算法章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "以下哪种算法在迭代过程中同时利用个体历史最优解和群体历史最优解( )",
+    "options": [
+      "A.遗传算法",
+      "B.蚁群算法",
+      "C.粒子群算法",
+      "D.模拟退火算法"
+    ],
+    "answer": "C.粒子群算法",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 84,
+    "chapter": "5.5 群智能算法章测试",
+    "time": "",
+    "type": "章节测试[判断题]",
+    "question": "遗传算法种的插入变异是在个体码串中随机选择一个码,然后将此码插入随机选择的插入点中间。( )",
+    "options": [],
+    "answer": "对",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 85,
+    "chapter": "6.1 机器学习简介",
+    "time": "03:20",
+    "type": "判断题",
+    "question": "任何通过数据训练的学习算法都属于机器学习。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "A：对",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 88,
+    "chapter": "6.2 监督学习",
+    "time": "14:31",
+    "type": "多选题",
+    "question": "监督学习方法包括( )",
+    "options": [
+      "A.K-近邻",
+      "B.随机森林",
+      "C.K-均值",
+      "D.决策树"
+    ],
+    "answer": "ABD：K-近邻、随机森林、决策树",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 89,
+    "chapter": "6.3 无监督学习",
+    "time": "02:14",
+    "type": "判断题",
+    "question": "好的聚类算法要实现聚类内部高相似，聚类之间低相似。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "A：对",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 91,
+    "chapter": "6.4 机器学习章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "决策树中的特征选择算法是( )",
+    "options": [
+      "A.信息增益",
+      "B.信息增益率",
+      "C.Gini系数",
+      "D.随机选择"
+    ],
+    "answer": "A.信息增益",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 92,
+    "chapter": "6.4 机器学习章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "机器学习算法不包括( )。",
+    "options": [
+      "A.物体跟踪",
+      "B.决策树",
+      "C.K近邻算法",
+      "D.支持向量机"
+    ],
+    "answer": "A.物体跟踪",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 93,
+    "chapter": "6.4 机器学习章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "提升决策树泛化能力的最好方式( )",
+    "options": [
+      "A.特征选择算法",
+      "B.递归的决策树生成过程",
+      "C.剪枝",
+      "D.减少训练样本"
+    ],
+    "answer": "C.剪枝",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 94,
+    "chapter": "6.4 机器学习章测试",
+    "time": "",
+    "type": "章节测试[判断题]",
+    "question": "无监督学习仍然需要数据标注。( )",
+    "options": [],
+    "answer": "错",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 95,
+    "chapter": "6.4 机器学习章测试",
+    "time": "",
+    "type": "章节测试[判断题]",
+    "question": "迁移学习是监督学习中的一种。( )",
+    "options": [],
+    "answer": "错",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 96,
+    "chapter": "7.1 神经网络概述",
+    "time": "02:06",
+    "type": "多选题",
+    "question": "深度学习在下面哪些领域获得成功应用( )",
+    "options": [
+      "A.图像识别",
+      "B.机器视觉",
+      "C.语音识别",
+      "D.自然语言理解"
+    ],
+    "answer": "ABCD：图像识别、机器视觉、语音识别、自然语言理解",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 98,
+    "chapter": "7.2 神经元与神经网络",
+    "time": "02:06",
+    "type": "判断题",
+    "question": "阶跃函数具有连续、不光滑等性质。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "B：错",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 99,
+    "chapter": "7.3 BP神经网络及其学习算法",
+    "time": "02:53",
+    "type": "判断题",
+    "question": "BP神经网络的神经元之间不存在同层连接和跨层连接。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "A：对",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 101,
+    "chapter": "7.4 卷积神经网络",
+    "time": "04:22",
+    "type": "判断题",
+    "question": "卷积神经网络结构中C层为特征映射层，S层为特征提取层。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "B：错",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 103,
+    "chapter": "7.5 人工神经网络与深度学习章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "卷积神经网络是( )",
+    "options": [
+      "A.RNN",
+      "B.DBN",
+      "C.CNN",
+      "D.GAN"
+    ],
+    "answer": "C.CNN",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 104,
+    "chapter": "7.5 人工神经网络与深度学习章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "下面哪种深度学习模型不能保留输入数据的时序信息( )",
+    "options": [
+      "A.循环神经网络(RNN)",
+      "B.长短时记忆网络(LSTM)",
+      "C.深度卷积神经网络(DCNN)"
+    ],
+    "answer": "C.深度卷积神经网络(DCNN)",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 105,
+    "chapter": "7.5 人工神经网络与深度学习章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "卷积神经络使用的关键技术不包括( )。",
+    "options": [
+      "A.感受野",
+      "B.权值共享",
+      "C.卷积运算",
+      "D.多层感知器"
+    ],
+    "answer": "D.多层感知器",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 106,
+    "chapter": "7.5 人工神经网络与深度学习章测试",
+    "time": "",
+    "type": "章节测试[判断题]",
+    "question": "一个三层的BP神经网络可以以任意精度逼近一个任意给定的连续函数。( )",
+    "options": [],
+    "answer": "对",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 107,
+    "chapter": "7.5 人工神经网络与深度学习章测试",
+    "time": "",
+    "type": "章节测试[判断题]",
+    "question": "BP网络是一个前馈网络，神经元之间不存在同层连接也不存在跨层连接。( )",
+    "options": [],
+    "answer": "对",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 108,
+    "chapter": "8.1 自然语言处理概述",
+    "time": "02:42",
+    "type": "多选题",
+    "question": "自然语言处理的基本任务是( )",
+    "options": [
+      "A.分词模块",
+      "B.词性标注",
+      "C.依存句法分析",
+      "D.命名实体识别"
+    ],
+    "answer": "ABCD：分词模块、词性标注、依存句法分析、命名实体识别",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 110,
+    "chapter": "8.2 词法分析、句法分析与语义分析",
+    "time": "02:20",
+    "type": "判断题",
+    "question": "英语词法分析切分单词容易，找出词素复杂。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "A：对",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 111,
+    "chapter": "8.3 词库",
+    "time": "02:30",
+    "type": "多选题",
+    "question": "依据词库进行分词的方法有哪些( )",
+    "options": [
+      "A.最大匹配法",
+      "B.逆向最大匹配法",
+      "C.逐词遍历匹配法",
+      "D.随机匹配法"
+    ],
+    "answer": "ABC：最大匹配法、逆向最大匹配法、逐词遍历匹配法",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 112,
+    "chapter": "8.4 机器翻译",
+    "time": "05:11",
+    "type": "多选题",
+    "question": "机器翻译经历了以下哪几代( )",
+    "options": [
+      "A.基于规则的机器翻译",
+      "B.基于实例的机器翻译",
+      "C.基于统计的机器翻译",
+      "D.神经机器翻译"
+    ],
+    "answer": "ABCD：基于规则、基于实例、基于统计的机器翻译和神经机器翻译",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 113,
+    "chapter": "8.5 自然语言人机交互",
+    "time": "05:00",
+    "type": "判断题",
+    "question": "对话系统是以完成特定任务为主要目的的人机交互系统。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "A：对",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 114,
+    "chapter": "8.6 自然语言处理与大模型章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "自然语言理解是人工智能的重要应用领域，下面列举中的( )不是它要实现的目标",
+    "options": [
+      "A.理解别人讲的话",
+      "B.对自然语言表示的信息进行分析概括或编辑",
+      "C.自动程序设计",
+      "D.机器翻译"
+    ],
+    "answer": "C.自动程序设计",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 115,
+    "chapter": "8.6 自然语言处理与大模型章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "自然语言理解是人工智能的重要应用领域，( )不是它的处理任务。",
+    "options": [
+      "A.对一段中文进行语义理解",
+      "B.对自然语言表示的信息进行分析概括或编辑",
+      "C.欣赏音乐",
+      "D.与Siri对话"
+    ],
+    "answer": "C.欣赏音乐",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 116,
+    "chapter": "8.6 自然语言处理与大模型章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "机器翻译属于下列哪个领域的应用?( )",
+    "options": [
+      "A.自然语言系统",
+      "B.机器学习",
+      "C.专家系统",
+      "D.人类感官模拟"
+    ],
+    "answer": "A.自然语言系统",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 117,
+    "chapter": "8.6 自然语言处理与大模型章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "与智能客服机器人交流时，人们采用的是( )。",
+    "options": [
+      "A.关键字",
+      "B.自然语言",
+      "C.手势",
+      "D.情感"
+    ],
+    "answer": "B.自然语言",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 118,
+    "chapter": "8.6 自然语言处理与大模型章测试",
+    "time": "",
+    "type": "章节测试[多选题]",
+    "question": "实现聊天机器人的主流的方法有( )",
+    "options": [
+      "A.基于规则的聊天机器人",
+      "B.基于检索的聊天机器人",
+      "C.基于生成的聊天机器人",
+      "D.基于答案排序的聊天机器人"
+    ],
+    "answer": "A.基于规则的聊天机器人；B.基于检索的聊天机器人；C.基于生成的聊天机器人",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 119,
+    "chapter": "9.1 计算机视觉概述",
+    "time": "02:40",
+    "type": "判断题",
+    "question": "从工程视角来看，计算机视觉要赋予机器“看”的智能。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "B：错",
+    "result": "更正后系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "更正后系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 121,
+    "chapter": "9.2 数字图像的类型及机内表示",
+    "time": "01:09",
+    "type": "判断题",
+    "question": "灰度图像中的灰度值，最小值为0(白)，最大值为255(黑)。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "B：错",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 123,
+    "chapter": "9.3 常用计算机视觉模型和关键技术",
+    "time": "10:05",
+    "type": "判断题",
+    "question": "大多数计算机视觉任务可以建模为广义的函数拟合问题。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "A：对",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 124,
+    "chapter": "9.4 常用计算机视觉模型和关键技术",
+    "time": "02:05",
+    "type": "判断题",
+    "question": "人脸识别的本质是对两张照片中人脸的相似度进行计算。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "A：对",
+    "result": "系统提示：恭喜你，答对了！",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "correct_message",
+      "text": "系统提示：恭喜你，答对了！"
+    },
+    "answer_label": "正确答案：",
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 126,
+    "chapter": "9.5 计算机视觉章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "计算机视觉的主要目标是( )",
+    "options": [
+      "A.生成逼真的虚拟场景图像",
+      "B.让计算机通过算法处理和理解视觉信息(如图像、视频)",
+      "C.仅用于人工智能游戏的图像渲染",
+      "D.优化图形处理器(GPU)的硬件性能"
+    ],
+    "answer": "B.让计算机通过算法处理和理解视觉信息(如图像、视频)",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 127,
+    "chapter": "9.5 计算机视觉章测试",
+    "time": "",
+    "type": "章节测试[单选题]",
+    "question": "下面给出图像特征计算局部二值模式(LBP)特征，计算得到的十进制结果是( )\n70 75 72\n77 80 75\n88 84 82",
+    "options": [
+      "A.14",
+      "B.95",
+      "C.255",
+      "D.64"
+    ],
+    "answer": "A.14",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 128,
+    "chapter": "9.5 计算机视觉章测试",
+    "time": "",
+    "type": "章节测试[多选题]",
+    "question": "常用的浅层视觉模型处理流程步骤包括( )",
+    "options": [
+      "A.图像预处理",
+      "B.特征设计与提取",
+      "C.特征汇聚或变换",
+      "D.分类器/回归器"
+    ],
+    "answer": "A.图像预处理；B.特征设计与提取；C.特征汇聚或变换；D.分类器/回归器",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 129,
+    "chapter": "9.5 计算机视觉章测试",
+    "time": "",
+    "type": "章节测试[判断题]",
+    "question": "计算机视觉研究的问题通常输入和输出都是图像。( )",
+    "options": [],
+    "answer": "错",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "id": 130,
+    "chapter": "9.5 计算机视觉章测试",
+    "time": "",
+    "type": "章节测试[判断题]",
+    "question": "目标对齐属于人脸识别中的图像特征提取过程。( )",
+    "options": [],
+    "answer": "错",
+    "answer_label": "正确答案：",
+    "result": "得分：2.0分",
+    "status": "verified_correct",
+    "verification": {
+      "kind": "full_score",
+      "score": 2,
+      "max_score": 2
+    },
+    "source_course": "人工智能导论（历史课程记录）"
+  }
+]

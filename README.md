@@ -1,0 +1,36 @@
+# StudyPilot · 知行
+
+同一个仓库提供 Windows 桌面程序和供 Agent 使用的安卓学习通技能。两者均通过 ADB 操作手机上的学习通，按课程目录核验任务点。Windows 程序可以独立运行。
+
+## 下载与开始
+
+在 [Releases](https://github.com/SPV233e6/StudyPilot/releases/latest) 下载所需文件。
+
+| 文件 | 使用方法 |
+| --- | --- |
+| StudyPilot-Windows.zip | 解压后阅读《从这里开始》，运行 StudyPilot.exe，跟随向导连接安卓手机、选择课程、配置模型 |
+| StudyPilot.exe | 已配置 ADB 的 Windows x64 电脑可直接使用 |
+| android-chaoxing.zip | 将解压得到的 android-chaoxing 文件夹放进 Agent 的技能目录，入口见 [SKILL.md](skills/android-chaoxing/SKILL.md) |
+
+手机需启用 USB 调试并授权连接，电脑需有 [Android Platform Tools](https://developer.android.com/tools/releases/platform-tools)。完整操作见[新手指南](从这里开始.txt)。程序默认预览，仍可能播放视频。提交测验、发布讨论和移动数据需分别开启。仅用于已获授权的课程操作。
+
+## 题库和模型
+
+《人工智能导论》内置 97 条由课程反馈确认的记录。其他课程使用独立题库。同名课程需填写不同的班级标记。按题干和选项内容匹配，未知题可依次使用副机 Ollama 和 DeepSeek。副机默认使用 SSH 别名 campus-pc，没有副机时请在向导取消该选项。
+
+可在向导验证并保存自己的 DeepSeek API Key，或配置环境变量 DEEPSEEK_API_KEY。向导用 Windows DPAPI 加密本机密钥。后台 Harness 是可选回退，需自行配置登录和独立工作目录。启用模型时，题面和相关课程资料会发送至所选模型。运行数据在当前用户的 LocalAppData 下的 StudyPilot 目录，默认不上传。
+
+## 源码与验证
+
+Windows 程序源码位于仓库根目录。建议在 Windows x64、Python 3.13 的独立虚拟环境运行以下命令。
+
+```powershell
+python -m pip install -r requirements.txt
+python regression.py
+python ui_smoke.py
+python build.py
+```
+
+产物为 dist/StudyPilot.exe。构建时包含 [ADB Keyboard](https://github.com/senzhk/ADBKeyBoard) 中文输入辅助包。需要输入中文时可能临时安装，结束时尝试恢复输入法。技能的操作参考和独立脚本位于 [skills/android-chaoxing](skills/android-chaoxing)。
+
+已测试两台 Windows 电脑上的导出、Android 10 真机目录读取与已完成、空目录、结课状态，以及 Android 9 模拟器的基础连接、界面树与截图。新课程样题用空题库验证了副机回答。尚未在新课程上连续验证整套播放、弹题、发布讨论和交卷流程。仓库不包含独立安卓客户端。

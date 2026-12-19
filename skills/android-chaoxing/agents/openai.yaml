@@ -1,0 +1,4 @@
+interface:
+  display_name: "安卓学习通课程操作"
+  short_description: "操控安卓学习通完成授权课程任务，优先查题库并记录新题与反馈"
+  default_prompt: "使用 $android-chaoxing 操控已连接的安卓手机，完成指定学习通课程任务并整理题库。"

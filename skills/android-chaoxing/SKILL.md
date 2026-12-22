@@ -16,7 +16,7 @@ description: 通过 ADB、UIAutomator 和截图操控安卓学习通，完成用
 
 ## 题库优先：命中与未命中
 
-读 [题库工作流](references/question-bank.md)。使用 `scripts/bank.py search` 搜索本地题库；可按需把 `assets/seed-bank.json` 中历史《人工智能导论》的97条已验证正确记录导入工作题库。种子库只收录明确答对或单题满分的最终答案；错误、待批阅和未验证讨论不进入检索库。
+读 [题库工作流](references/question-bank.md)。使用 `scripts/bank.py search` 搜索本地题库；可按需把 `assets/seed-bank.json` 中历史《人工智能导论》的137条已验证正确记录导入工作题库。种子库只收录明确答对、公布标准答案或单题满分的最终答案；错误、待批阅和未验证讨论不进入检索库。
 
 - **命中**：核对题干中的否定词、数字、单位、条件、题型和选项文字；按答案内容映射当前选项。不能照搬历史字母或相似题答案。查看 `verification` 和证据，确认系统认可。检索只返回已验证正确记录。
 - **未命中**：自动获取题干、题型、全部选项、公式/图片及章节；UI 文本缺失则截图视觉读取，保留原图。题面完整后，由 agent 根据课程内容推理答案；需要资料时检索可用课程材料或公开权威资料并记录来源，不凭空声称获取了标准答案。
@@ -35,5 +35,5 @@ description: 通过 ADB、UIAutomator 和截图操控安卓学习通，完成用
 
 - `scripts/phone.py`：显式设备选择、UI 导出、截图、点击/滑动/返回、ADB Keyboard 中文输入。只控制界面，不自动答题。
 - `scripts/bank.py`：题库导入、精确/候选匹配、追加尝试、从 UI XML 读取文本、Markdown/Word 导出。候选评分不是正确率。
-- `assets/seed-bank.json`：97条系统验证正确的人工智能课程答案。未验证的讨论题及其附图不打包进正确题库。
+- `assets/seed-bank.json`：137条系统验证正确的人工智能课程答案。未验证的讨论题及其附图不打包进正确题库。
 - [已验证案例和故障](references/known-pitfalls.md)：这次设备上的实际现象和处理方式。

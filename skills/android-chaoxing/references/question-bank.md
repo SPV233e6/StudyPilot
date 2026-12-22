@@ -4,7 +4,7 @@
 
 ## 使用
 
-种子库含历史《人工智能导论》97条已验证正确记录。导入工作副本，不修改安装目录。重复题可能被去重。
+种子库含历史《人工智能导论》137条已验证正确记录。导入工作副本，不修改安装目录。重复题可能被去重。
 
 ```powershell
 python scripts/bank.py import --bank bank.json --source SKILL/assets/seed-bank.json

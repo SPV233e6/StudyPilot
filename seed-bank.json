@@ -2051,5 +2051,827 @@
       "max_score": 2
     },
     "source_course": "人工智能导论（历史课程记录）"
+  },
+  {
+    "question": "一个二分类模型对100个样本进行预测，其中正类40个，负类60个。模型的预测结果显示，预测为正类的样本有50个，在这50个中，真正是正类的有30个。那么该模型的精度是",
+    "options": [
+      "A.30%",
+      "B.50%",
+      "C.60%",
+      "D.75%"
+    ],
+    "answer": "C.60%",
+    "type": "单选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 131,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "C.60%",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "以下哪种算法不属于监督学习？",
+    "options": [
+      "A.线性回归",
+      "B.K-Means聚类",
+      "C.决策树",
+      "D.支持向量机"
+    ],
+    "answer": "B.K-Means聚类",
+    "type": "单选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 132,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.K-Means聚类",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "在构建决策树时，我们使用“信息增益”来选择划分特征。其背后的基本思想是：",
+    "options": [
+      "A.选择使得划分后子节点样本数量最均衡的特征",
+      "B.选择使得划分后子节点纯度最低的特征",
+      "C.选择使得划分后子节点纯度最高的特征，即熵或基尼不纯度减少最多的特征",
+      "D.选择与目标变量相关性最弱的特征"
+    ],
+    "answer": "C.选择使得划分后子节点纯度最高的特征，即熵或基尼不纯度减少最多的特征",
+    "type": "单选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 133,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "C.选择使得划分后子节点纯度最高的特征，即熵或基尼不纯度减少最多的特征",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "关于L1（Lasso）和L2（Ridge）正则化，以下说法错误的是：",
+    "options": [
+      "A.L1正则化倾向于产生稀疏的权重向量，可用于特征选择。",
+      "B.L2正则化通过对权重平方进行惩罚，防止过拟合。",
+      "C.在损失函数中，L1正则项是权重的绝对值之和，L2正则项是权重的平方和。",
+      "D.L2正则化比L1正则化更易获得稀疏解。"
+    ],
+    "answer": "D.L2正则化比L1正则化更易获得稀疏解。",
+    "type": "单选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 134,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "D.L2正则化比L1正则化更易获得稀疏解。",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "关于K近邻算法，以下说法正确的是：",
+    "options": [
+      "A.它需要通过训练数据学习一个复杂的模型。",
+      "B.它对所有特征进行同等权重的距离计算。",
+      "C.参数K值越小，模型越容易过拟合。",
+      "D.它是一种典型的无监督模型。"
+    ],
+    "answer": "B.它对所有特征进行同等权重的距离计算。",
+    "type": "单选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 135,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.它对所有特征进行同等权重的距离计算。",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "以下哪个属于监督学习的典型任务？",
+    "options": [
+      "A.将客户分成不同群体，无标签数据",
+      "B.根据房屋面积、卧室数量预测房价",
+      "C.在玩游戏中通过试错学习最优策略",
+      "D.用PCA对高维数据进行降维"
+    ],
+    "answer": "B.根据房屋面积、卧室数量预测房价",
+    "type": "单选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 136,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.根据房屋面积、卧室数量预测房价",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "如果模型在训练集上准确率很高，但在测试集上准确率明显偏低，这种情况最可能是：",
+    "options": [
+      "A.欠拟合",
+      "B.过拟合",
+      "C.数据泄露",
+      "D.梯度消失"
+    ],
+    "answer": "B.过拟合",
+    "type": "单选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 137,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.过拟合",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "以下哪个算法通常用于分类问题？",
+    "options": [
+      "A.线性回归",
+      "B.K-近邻（KNN）",
+      "C.主成分分析（PCA）",
+      "D.K-均值聚类（K-Means）"
+    ],
+    "answer": "B.K-近邻（KNN）",
+    "type": "单选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 138,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.K-近邻（KNN）",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "在机器学习中，“特征”指的是什么？",
+    "options": [
+      "A.模型预测的目标值",
+      "B.用于预测的输入变量",
+      "C.模型的参数",
+      "D.训练样本的数量"
+    ],
+    "answer": "B.用于预测的输入变量",
+    "type": "单选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 139,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.用于预测的输入变量",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "以下哪个评估指标最适合衡量二分类中“所有正例被正确识别出的比例”？",
+    "options": [
+      "A.精确率（Precision）",
+      "B.召回率（Recall）",
+      "C.准确率（Accuracy）",
+      "D.F1分数"
+    ],
+    "answer": "B.召回率（Recall）",
+    "type": "单选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 140,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.召回率（Recall）",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "在支持向量机中，最大间隔准则的主要作用是？",
+    "options": [
+      "A.使训练样本数量最少",
+      "B.使异类支持向量到超平面的距离之和最大，提高分类置信度",
+      "C.使所有样本都落在超平面上",
+      "D.降低特征维度"
+    ],
+    "answer": "B.使异类支持向量到超平面的距离之和最大，提高分类置信度",
+    "type": "单选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 141,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.使异类支持向量到超平面的距离之和最大，提高分类置信度",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "Bootstrap 抽样方式的特点是？",
+    "options": [
+      "A.无放回抽样且每个样本只能抽一次",
+      "B.有放回地均匀抽样，可能重复抽到同一样本",
+      "C.只抽取正类样本",
+      "D.按样本距离远近分层抽样"
+    ],
+    "answer": "B.有放回地均匀抽样，可能重复抽到同一样本",
+    "type": "单选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 142,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.有放回地均匀抽样，可能重复抽到同一样本",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "K均值算法的优化目标是最小化以下哪一项？",
+    "options": [
+      "A.簇间距离之和",
+      "B.簇内样本到簇中心的平方误差之和",
+      "C.支持向量的个数",
+      "D.分类间隔的倒数"
+    ],
+    "answer": "B.簇内样本到簇中心的平方误差之和",
+    "type": "单选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 143,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.簇内样本到簇中心的平方误差之和",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "在模型评估中，准确率是评估分类模型性能的唯一可靠指标。\n（ ）",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "B.错",
+    "type": "判断题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 144,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.错",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "K均值算法的聚类结果一定与初始簇中心的选取无关。",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "B.错",
+    "type": "判断题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 145,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.错",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "混淆矩阵只能用于二分类问题，不能用于多分类问题的评价。",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "B.错",
+    "type": "判断题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 146,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.错",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "关于 Bagging 算法，下列说法正确的是？",
+    "options": [
+      "A.它通常基于 Bootstrap 有放回抽样生成多个训练子集",
+      "B.它通过对多个基学习器的结果进行结合来提升泛化能力",
+      "C.它要求所有基学习器必须完全相同且不能并行训练",
+      "D.分类任务中常用投票法，回归任务中常用平均法"
+    ],
+    "answer": "A.它通常基于 Bootstrap 有放回抽样生成多个训练子集；B.它通过对多个基学习器的结果进行结合来提升泛化能力；D.分类任务中常用投票法，回归任务中常用平均法",
+    "type": "多选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 147,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.它通常基于 Bootstrap 有放回抽样生成多个训练子集；B.它通过对多个基学习器的结果进行结合来提升泛化能力；D.分类任务中常用投票法，回归任务中常用平均法",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "关于混淆矩阵与模型验证，下列说法正确的是？",
+    "options": [
+      "A.混淆矩阵可以展示真正例、假正例、真负例和假负例的数量",
+      "B.准确率适合直接评价类别极度不平衡的数据",
+      "C.交叉验证可用于更稳定地估计模型泛化性能",
+      "D.查准率和查全率可以从混淆矩阵计算得到"
+    ],
+    "answer": "A.混淆矩阵可以展示真正例、假正例、真负例和假负例的数量；C.交叉验证可用于更稳定地估计模型泛化性能；D.查准率和查全率可以从混淆矩阵计算得到",
+    "type": "多选题",
+    "chapter": "第六章机器学习作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 148,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.混淆矩阵可以展示真正例、假正例、真负例和假负例的数量；C.交叉验证可用于更稳定地估计模型泛化性能；D.查准率和查全率可以从混淆矩阵计算得到",
+      "evidence": "学习通作业详情 · 第六章机器学习作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "BP神经网络学习模型属于以下哪种机器学习算法?( )",
+    "options": [
+      "A.有监督学习",
+      "B.无监督学习",
+      "C.半监督学习",
+      "D.反馈神经网络"
+    ],
+    "answer": "A.有监督学习",
+    "type": "单选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 149,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.有监督学习",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "关于感知机（Perceptron）的描述，以下哪项是\n错误\n的？",
+    "options": [
+      "A.它是一个单层的人工神经网络模型。",
+      "B.它可以用来解决线性可分问题。",
+      "C.它的激活函数通常使用Sigmoid或ReLU。",
+      "D.它通过梯度下降算法来迭代更新权重。"
+    ],
+    "answer": "C.它的激活函数通常使用Sigmoid或ReLU。",
+    "type": "单选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 150,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "C.它的激活函数通常使用Sigmoid或ReLU。",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "在一个人工神经元中，输入为向量x，权重向量为w，偏置为b，激活函数为f。其输出y是什么？",
+    "options": [
+      "A.y = f(x * w + b)",
+      "B.y = f(Σ(x + w) + b)",
+      "C.y = f(w * x )",
+      "D.y = f(Σ(wi * xi) + b)"
+    ],
+    "answer": "D.y = f(Σ(wi * xi) + b)",
+    "type": "单选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 151,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "D.y = f(Σ(wi * xi) + b)",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "对于一个输入为100x100像素的RGB图像，使用一个包含32个3x3滤波器的卷积层（步长为1，无填充），输出的特征图尺寸是？",
+    "options": [
+      "A.100x100x32",
+      "B.98x98x32",
+      "C.100x100x3",
+      "D.98x98x3"
+    ],
+    "answer": "B.98x98x32",
+    "type": "单选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 152,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.98x98x32",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "在BP（反向传播）算法中，误差信号从输出层向输入层逐层传递，其核心目的是为了计算：",
+    "options": [
+      "A.输入数据的分布特征",
+      "B.每一层权重的更新方向（梯度）",
+      "C.激活函数的输出值",
+      "D.神经网络的初始权值"
+    ],
+    "answer": "B.每一层权重的更新方向（梯度）",
+    "type": "单选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 153,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.每一层权重的更新方向（梯度）",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "在神经网络训练中，以下哪一项通常需要人工预先设定，而不能通过BP（反向传播）算法自动学习得到？",
+    "options": [
+      "A.隐藏层之间的连接权重",
+      "B.输出层的偏置项",
+      "C.学习率的大小",
+      "D.卷积核中的具体数值"
+    ],
+    "answer": "C.学习率的大小",
+    "type": "单选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 154,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "C.学习率的大小",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "下面关于卷积神经网络的参数个数，描述正确的是：",
+    "options": [
+      "A.输入层和输出层神经元的个数",
+      "B.卷积核的个数",
+      "C.隐藏层神经元个数和隐藏层神经元与输入层神经元的连接数",
+      "D.卷积核的参数数量"
+    ],
+    "answer": "D.卷积核的参数数量",
+    "type": "单选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 155,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "D.卷积核的参数数量",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "关于神经网络的学习过程，下列说法正确的是？",
+    "options": [
+      "A.神经网络的学习主要是通过改变激活函数来实现的",
+      "B.神经网络的学习本质上是通过调整网络连接的权值或结构，使输出逼近期望目标",
+      "C.神经网络的学习主要是通过增加网络层数来提升性能的",
+      "D.神经网络的学习主要是通过调整输入和输出实现的"
+    ],
+    "answer": "B.神经网络的学习本质上是通过调整网络连接的权值或结构，使输出逼近期望目标",
+    "type": "单选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 156,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.神经网络的学习本质上是通过调整网络连接的权值或结构，使输出逼近期望目标",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "下列关于激活函数的说法中，正确的是（ ）。",
+    "options": [
+      "A.激活函数的作用是将神经元的加权和转换为非线性输出",
+      "B.激活函数只能使用线性函数",
+      "C.激活函数不参与神经网络的训练过程",
+      "D.激活函数一定输出概率值"
+    ],
+    "answer": "A.激活函数的作用是将神经元的加权和转换为非线性输出",
+    "type": "单选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 157,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.激活函数的作用是将神经元的加权和转换为非线性输出",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "误差反向传播算法的核心思想是（ ）。",
+    "options": [
+      "A.将误差从输出层向隐藏层和输入层方向传播，并据此调整权值",
+      "B.只根据输入数据随机调整权值",
+      "C.只更新输出层偏置，不更新权值",
+      "D.先更新输入层，再更新输出层"
+    ],
+    "answer": "A.将误差从输出层向隐藏层和输入层方向传播，并据此调整权值",
+    "type": "单选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 158,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.将误差从输出层向隐藏层和输入层方向传播，并据此调整权值",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "在BP神经网络中，隐藏层的主要作用是（ ）。",
+    "options": [
+      "A.直接输出最终预测结果",
+      "B.提取输入数据的中间特征并进行非线性映射",
+      "C.存储训练样本标签",
+      "D.替代损失函数"
+    ],
+    "answer": "B.提取输入数据的中间特征并进行非线性映射",
+    "type": "单选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 159,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.提取输入数据的中间特征并进行非线性映射",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "在卷积神经网络中，卷积计算通常是指（ ）。",
+    "options": [
+      "A.卷积核在输入特征图上滑动并计算局部区域的点积加权和",
+      "B.对输入特征图所有像素求平均",
+      "C.将输入特征图直接展开为一维向量",
+      "D.对输出层误差进行反向传播"
+    ],
+    "answer": "A.卷积核在输入特征图上滑动并计算局部区域的点积加权和",
+    "type": "单选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 160,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.卷积核在输入特征图上滑动并计算局部区域的点积加权和",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "反向传播算法需要应用链式法则计算参数的权重。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "A.对",
+    "type": "判断题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 161,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.对",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "生成对抗网络的结构包括生成器和判别器两部分。( )",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "A.对",
+    "type": "判断题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 162,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.对",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "卷积神经网络（CNN）中的参数共享机制是其能够显著减少参数数量的主要原因之一。",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "A.对",
+    "type": "判断题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 163,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.对",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "误差反向传播算法利用链式法则计算损失函数对各层权值的梯度。",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "A.对",
+    "type": "判断题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 164,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.对",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "BP神经网络的隐藏层神经元数量越多越好，不会带来过拟合或计算代价问题。",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "B.错",
+    "type": "判断题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 165,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "B.错",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "激活函数的主要作用之一是引入非线性，使神经网络能够拟合复杂的非线性关系。",
+    "options": [
+      "A.对",
+      "B.错"
+    ],
+    "answer": "A.对",
+    "type": "判断题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 166,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.对",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "关于梯度下降法，下列说法正确的有（ ）。",
+    "options": [
+      "A.梯度下降法沿着损失函数梯度的反方向更新参数",
+      "B.学习率过大会导致训练不稳定甚至发散",
+      "C.学习率过小可能导致收敛速度过慢",
+      "D.梯度下降法只能用于线性回归，不能用于神经网络"
+    ],
+    "answer": "A.梯度下降法沿着损失函数梯度的反方向更新参数；B.学习率过大会导致训练不稳定甚至发散；C.学习率过小可能导致收敛速度过慢",
+    "type": "多选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 167,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.梯度下降法沿着损失函数梯度的反方向更新参数；B.学习率过大会导致训练不稳定甚至发散；C.学习率过小可能导致收敛速度过慢",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "关于LeNet5及深度学习应用，下列说法正确的有（ ）。",
+    "options": [
+      "A.LeNet5是早期用于手写数字识别的卷积神经网络",
+      "B.LeNet5包含卷积层、池化层和全连接层",
+      "C.深度学习可应用于图像分类、语音识别等任务",
+      "D.LeNet5完全不需要训练即可达到高识别准确率"
+    ],
+    "answer": "A.LeNet5是早期用于手写数字识别的卷积神经网络；B.LeNet5包含卷积层、池化层和全连接层；C.深度学习可应用于图像分类、语音识别等任务",
+    "type": "多选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 168,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.LeNet5是早期用于手写数字识别的卷积神经网络；B.LeNet5包含卷积层、池化层和全连接层；C.深度学习可应用于图像分类、语音识别等任务",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "关于卷积神经网络中的局部感受野，下列说法正确的有（ ）。",
+    "options": [
+      "A.局部感受野使神经元只连接输入特征图的局部区域",
+      "B.局部连接有助于减少参数数量",
+      "C.局部感受野有助于提取图像局部特征",
+      "D.局部感受野要求每个神经元连接整张输入图像的所有像素"
+    ],
+    "answer": "A.局部感受野使神经元只连接输入特征图的局部区域；B.局部连接有助于减少参数数量；C.局部感受野有助于提取图像局部特征",
+    "type": "多选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 169,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.局部感受野使神经元只连接输入特征图的局部区域；B.局部连接有助于减少参数数量；C.局部感受野有助于提取图像局部特征",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
+  },
+  {
+    "question": "在人工神经网络（ANN）的训练与评估中，标签(        )发挥着哪些核心作用?",
+    "options": [
+      "A.作为监督学习中的“标准答案”，用于计算损失函数（Loss），从而产生反向传播的误差信号。",
+      "B.在分类任务中，标签通常决定输出层的维度（类别数）和激活函数的选择（如 Softmax）。",
+      "C.标签的准确性直接决定模型能否学到正确的决策边界，错误标签会引入噪声并降低泛化能力。",
+      "D.在聚类算法中，模型训练也必须依赖标签来更新权重。"
+    ],
+    "answer": "A.作为监督学习中的“标准答案”，用于计算损失函数（Loss），从而产生反向传播的误差信号。；B.在分类任务中，标签通常决定输出层的维度（类别数）和激活函数的选择（如 Softmax）。；C.标签的准确性直接决定模型能否学到正确的决策边界，错误标签会引入噪声并降低泛化能力。",
+    "type": "多选题",
+    "chapter": "第七章人工神经网络作业",
+    "status": "verified_correct",
+    "answer_label": "正确答案：",
+    "id": 170,
+    "source_course": "人工智能导论",
+    "verification": {
+      "kind": "official_answer",
+      "text": "A.作为监督学习中的“标准答案”，用于计算损失函数（Loss），从而产生反向传播的误差信号。；B.在分类任务中，标签通常决定输出层的维度（类别数）和激活函数的选择（如 Softmax）。；C.标签的准确性直接决定模型能否学到正确的决策边界，错误标签会引入噪声并降低泛化能力。",
+      "evidence": "学习通作业详情 · 第七章人工神经网络作业 · 正确答案栏"
+    }
   }
 ]

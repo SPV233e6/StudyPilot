@@ -44,9 +44,12 @@ class Store:
         self.root.mkdir(exist_ok=True)
         self.db=sqlite3.connect(self.root/'course.sqlite',timeout=10)
         self.db.executescript('CREATE TABLE IF NOT EXISTS answers(k TEXT PRIMARY KEY,stem TEXT,row TEXT); CREATE INDEX IF NOT EXISTS by_stem ON answers(stem); CREATE TABLE IF NOT EXISTS audit(t REAL,row TEXT);CREATE TABLE IF NOT EXISTS state(k TEXT PRIMARY KEY,v TEXT);')
-        if not self.get('seed'):
-            if course=='人工智能导论':self.import_file(ASSET/'seed-bank.json')
-            self.set('seed',True)
+        if course=='人工智能导论':
+            seed=ASSET/'seed-bank.json'
+            revision=hashlib.sha256(seed.read_bytes()).hexdigest()
+            if self.get('seed')!=revision:
+                self.import_file(seed)
+                self.set('seed',revision)
         self.set('course',course)
     def set(self,k,v):
         with self.db:self.db.execute('INSERT OR REPLACE INTO state VALUES (?,?)',(k,json.dumps(v,ensure_ascii=False)))

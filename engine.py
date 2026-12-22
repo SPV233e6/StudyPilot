@@ -267,6 +267,9 @@ class Engine:
         if p.get('继续学习') and '下一章节' in p.text:self.act(p.get('继续学习'));return
         if p.get('课堂笔记'):raise Halt('当前为笔记页，请返回课程')
         self.wait(1)
+    def homework(self):
+        from homework import preview
+        return preview(self)
     def start(self,inspect=False):
         try:
             if not inspect:self.d.restore()

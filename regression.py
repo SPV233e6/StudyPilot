@@ -6,7 +6,8 @@ tmp=tempfile.TemporaryDirectory()
 os.environ['STUDYPILOT_HOME']=tmp.name
 from engine import *
 s=Store('人工智能导论')
-assert len(s.rows())==97 and all(s.find(q) for q in s.rows())
+size=len(bank.read(ASSET/'seed-bank.json'))
+assert len(s.rows())==size and all(s.find(q) for q in s.rows())
 q=dict(type='判断题',question='灰度图像中的灰度值，最小值为0(白)，最大值为255(黑)。( )',options=['A.错','B.对'])
 with patch('core.local',side_effect=AssertionError),patch('core.cloud',side_effect=AssertionError):
     assert solve(s,q,DEFAULT,print)==('A','题库')
@@ -16,7 +17,7 @@ with patch('core.local',return_value='{"answer":"B","confidence":0.32}'),patch('
 s.record(q,'B','模拟','待批阅');assert not s.find(q)
 s.record(q,'B','模拟','真遗憾');assert not s.find(q)
 s.record(q,'A','模拟','答对',dict(kind='correct_message',text='恭喜你，答对了！'));assert s.find(q)=='A'
-assert len(s.rows())==98
+assert len(s.rows())==size+1
 files=sorted(Path('../学习通题库/界面记录').glob('*.xml'))
 if files:
     pages=[Page(x.read_bytes()) for x in files]

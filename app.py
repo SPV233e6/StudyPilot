@@ -66,6 +66,14 @@ def gui():
         threading.Thread(target=worker,daemon=True).start()
     btn(device,'检测设备',lambda:job(lambda c:log('已授权设备  '+(', '.join(devices()) or '无'))))
     btn(r,'读取当前页',lambda:job(lambda c:Engine(c,log,ev).start(True)))
+    def assignment():
+        from tkinter import simpledialog
+        name=simpledialog.askstring('独立作业','请输入本次作业完整名称。留空仅预览最近到期的作业。',parent=root)
+        if name is None:return
+        name=name.strip()
+        submit=bool(name and vars['submit'].get() and messagebox.askyesno('提交作业',f'允许核对全部答案后正式提交《{name}》？选择否仅预览。'))
+        job(lambda c:Engine(dict(c,assignment=name,submit=submit),log,ev).homework())
+    btn(r,'独立作业',assignment,True)
     btn(r,'开始 / 续跑',lambda:job(lambda c:Engine(c,log,ev).start()),True)
     btn(r,'停止',lambda:(ev.set(),log('正在停止，等待当前请求结束并恢复输入法')))
     btn(r,'恢复输入法',lambda:job(lambda c:(Phone(c['serial']).restore(),log('输入法恢复检查完成'))))
@@ -128,15 +136,17 @@ def gui():
     root.protocol('WM_DELETE_WINDOW',close);refresh();log('先查课程题库，再调用副机，最后按设置请求 DeepSeek。');root.mainloop()
 def main():
     if len(sys.argv)==1:return gui()
-    parser=argparse.ArgumentParser();parser.add_argument('action',choices=['inspect','run','probe','export','restore','devices','replay'])
+    parser=argparse.ArgumentParser();parser.add_argument('action',choices=['inspect','run','probe','export','restore','devices','replay','homework'])
     parser.add_argument('--course');parser.add_argument('--serial');parser.add_argument('--out',required=True);parser.add_argument('--input');parser.add_argument('--submit',action='store_true');parser.add_argument('--discussion',action='store_true');parser.add_argument('--data',action='store_true')
-    a=parser.parse_args();cfg=settings()
+    parser.add_argument('--assignment')
+    a=parser.parse_args();cfg=settings();cfg['assignment']=a.assignment
     cfg.update({k:v for k,v in vars(a).items() if k in cfg and v is not None})
     dest=Path(a.out);dest.parent.mkdir(parents=True,exist_ok=True)
     def log(s):
         with dest.open('a',encoding='utf8') as f:f.write(str(s)+'\n')
     try:
         if a.action=='devices':log(devices())
+        elif a.action=='homework':Engine(cfg,log).homework()
         elif a.action=='restore':Phone(cfg['serial']).restore();log('恢复完成')
         elif a.action=='export':selected(cfg).export(dest)
         elif a.action=='replay':

@@ -9,12 +9,31 @@ s=Store('人工智能导论')
 size=len(bank.read(ASSET/'seed-bank.json'))
 assert len(s.rows())==size and all(s.find(q) for q in s.rows())
 q=dict(type='判断题',question='灰度图像中的灰度值，最小值为0(白)，最大值为255(黑)。( )',options=['A.错','B.对'])
-with patch('core.local',side_effect=AssertionError),patch('core.cloud',side_effect=AssertionError):
+with patch('core.cloud',side_effect=AssertionError):
     assert solve(s,q,DEFAULT,print)==('A','题库')
 q['question']='未见样题'
-with patch('core.local',return_value='{"answer":"B","confidence":0.32}'),patch('core.cloud',return_value='{"answer":"A","confidence":0.96}'):
+def vote(answer,ambiguous=False):
+    return json.dumps(dict(answer=answer,confidence=.96,ambiguous=ambiguous))
+with patch('core.cloud',side_effect=[vote('A'),vote('B')]):
     assert solve(s,q,DEFAULT,print)==('A','DeepSeek')
+for replies in ([vote('A'),vote('A')],[vote('A',True),vote('B',True)]):
+    with patch('core.cloud',side_effect=replies):
+        try:solve(s,q,DEFAULT,print)
+        except RuntimeError:pass
+        else:raise AssertionError('Unresolved disagreement or ambiguity accepted')
+calc=dict(type='单选题',question='共200个样本，预测为正类的样本有80个，真正是正类的有20个，精确率是',options=['A.10%','B.25%','C.40%'])
+assert metric_check(calc)=='B' and metric_check(dict(calc,question=calc['question'].replace('精确率','召回率'))) is None
+with patch('core.cloud',side_effect=[vote('A'),vote('C')]):
+    try:solve(s,calc,DEFAULT,print)
+    except RuntimeError:pass
+    else:raise AssertionError('Wrong denominator accepted twice')
 s.record(q,'B','模拟','待批阅');assert not s.find(q)
+mixed=dict(type='单选题',question='下列描述正确的是',options=['A.默认均匀分配权重','B.参数越大越容易欠拟合'])
+with patch('core.cloud',return_value=vote('B',True)) as reviewer:
+    try:solve(s,mixed,DEFAULT,print)
+    except RuntimeError:pass
+    else:raise AssertionError('Ambiguous single choice not stopped')
+    assert reviewer.called
 s.record(q,'B','模拟','真遗憾');assert not s.find(q)
 s.record(q,'A','模拟','答对',dict(kind='correct_message',text='恭喜你，答对了！'));assert s.find(q)=='A'
 assert len(s.rows())==size+1

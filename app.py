@@ -3,7 +3,7 @@ import argparse,threading,queue,traceback
 def selected(c):return Store(c['course'],c.get('group',''))
 def settings():
     file=HOME/'settings.json'
-    return {**DEFAULT,'max_score':0,'correct':False,'group':'','local_enabled':True,**(bank.read(file) if file.exists() else {})}
+    return {**DEFAULT,'max_score':0,'correct':False,'group':'',**(bank.read(file) if file.exists() else {})}
 def gui():
     import tkinter as tk
     from tkinter import ttk, filedialog, messagebox
@@ -78,11 +78,10 @@ def gui():
     btn(r,'停止',lambda:(ev.set(),log('正在停止，等待当前请求结束并恢复输入法')))
     btn(r,'恢复输入法',lambda:job(lambda c:(Phone(c['serial']).restore(),log('输入法恢复检查完成'))))
     btn(r,'数据目录',lambda:os.startfile(selected(config()).root))
-    line(models,'副机 Ollama','model');line(models,'DeepSeek 模型','cloud_model')
+    line(models,'DeepSeek 模型','cloud_model')
     line(models,'最低置信度','threshold');line(models,'巡检间隔（秒）','interval');line(models,'每题满分（未知填 0）','max_score')
-    r=row(models);check(r,'允许 DeepSeek 回退','cloud');check(r,'无密钥时使用后台 Harness','harness')
-    line(models,'Harness 独立目录','workspace')
-    ttk.Label(models,text='副机通过 SSH campus-pc 连接。云端优先读取 DEEPSEEK_API_KEY。未设置密钥且关闭 Harness 时，仅用本地模型。',wraplength=740).pack(anchor='w')
+    check(row(models),'题库未命中时调用 DeepSeek 官方 API','cloud')
+    ttk.Label(models,text='API Key 在使用向导第 3 步配置。选择题使用高强度推理并独立复核。').pack(anchor='w')
     r=row(models)
     btn(r,'保存设置',lambda:job(lambda c:log('已保存。提交、讨论、每题满分和流量授权每次启动重置。')),True)
     def unlock():
@@ -133,7 +132,7 @@ def gui():
     def close():
         if active[0]:ev.set();status.set('正在收尾');root.after(400,close)
         else:root.destroy()
-    root.protocol('WM_DELETE_WINDOW',close);refresh();log('先查课程题库，再调用副机，最后按设置请求 DeepSeek。');root.mainloop()
+    root.protocol('WM_DELETE_WINDOW',close);refresh();log('先查课程题库，未命中时仅使用 DeepSeek 官方 API。');root.mainloop()
 def main():
     if len(sys.argv)==1:return gui()
     parser=argparse.ArgumentParser();parser.add_argument('action',choices=['inspect','run','probe','export','restore','devices','replay','homework'])

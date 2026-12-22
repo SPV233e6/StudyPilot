@@ -15,7 +15,7 @@ def api_test(cfg,key):
     if not secret:raise ValueError('请先粘贴密钥，或选择跳过云端。')
     if not secret.isascii() or any(c.isspace() for c in secret):raise ValueError('密钥包含空格或非英文字符，请重新复制完整密钥。')
     try:
-        text=cloud('Return a JSON object with field ok set to true. No other text.',dict(cfg,_key=secret,harness=False))
+        text=cloud('Return a JSON object with field ok set to true. No other text.',dict(cfg,_key=secret))
         if parse(text).get('ok') is not True:raise ValueError('接口已响应，但样例格式不正确，请检查模型名称。')
     except urllib.error.HTTPError as e:
         raise ValueError({401:'密钥无效或已撤销，请在平台重新创建。',402:'账户余额不足，请检查余额。',403:'账户无权使用该模型。',429:'请求过于频繁，稍后再试。',400:'请求参数有误，请核对模型名称。',404:'找不到模型或接口，请核对模型名称。'}.get(e.code,'接口暂时不可用，请稍后再试。')) from None
@@ -72,10 +72,8 @@ def setup(frame,tabs,main,vars,job,events,log,config):
             def fill(v):vars['course'].set(v[0]);msg.set(v[0]+' · '+v[1])
             button(row(),'读取手机上的课程',lambda:task(readcourse,fill),True)
         elif i==2:
-            note('总是先查正确答案库。没有副机可取消第一项。没有 API Key 可关闭云端，未解决的题会暂停。')
-            r=row()
-            for k,t in [('local_enabled','副机优先'),('cloud','DeepSeek 回退'),('harness','无密钥时用本机 Harness')]:
-                ttk.Checkbutton(r,text=t,variable=vars[k]).pack(side='left',padx=4)
+            note('先查正确答案库，未知题只调用 DeepSeek 官方 API。无密钥时可仅使用题库。')
+            ttk.Checkbutton(row(),text='启用 DeepSeek 官方 API',variable=vars['cloud']).pack(side='left')
             note('在 DeepSeek 开放平台登录 → API keys → 创建密钥，复制到下方。验证会发送一条小样题并可能计费。')
             line('API Key',key,True)
             r=row()
@@ -89,15 +87,10 @@ def setup(frame,tabs,main,vars,job,events,log,config):
                 if messagebox.askyesno('删除本机密钥','只删除当前 Windows 账户保存的副本。要撤销密钥，仍需到开放平台操作。'):
                     vault.save('');key.set('');msg.set('已删除本机副本。环境变量不受影响。')
             button(r,'删除本机密钥',forget)
-            def probe(c):
-                try:result=parse(local('Return JSON {"ok":true}',c))
-                except Exception:raise ValueError('副机不可用。请核对 SSH 别名 campus-pc、Ollama 和模型名，或取消副机优先。') from None
-                return '副机模型可用' if result.get('ok') else '模型响应格式不符合预期'
-            button(r,'测试副机',lambda:task(probe,msg.set))
             msg.set('已检测到加密密钥' if vault.path().exists() else '未保存密钥。可跳过此步骤。')
         else:
             note('当前课程  '+vars['course'].get()+'  '+vars['group'].get())
-            note('答题顺序  题库'+(' → 副机' if vars['local_enabled'].get() else '')+(' → DeepSeek' if vars['cloud'].get() else ''))
+            note('答题顺序  题库'+(' → DeepSeek' if vars['cloud'].get() else ''))
             note('首次使用请保留默认预览。进入「课程」后点击「读取当前页」，检查名称和进度，再点「开始 / 续跑」。')
             note('预览仍会播放视频。遇到题目时只给建议并暂停。需要提交或发帖时，在课程页分别勾选。保持手机亮屏和学习通在前台。')
             note('点击「停止」后等状态恢复为就绪再拔线。题库可在「正确答案库」导出。')

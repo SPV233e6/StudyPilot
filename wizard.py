@@ -92,7 +92,7 @@ def setup(frame,tabs,main,vars,job,events,log,config):
             note('当前课程  '+vars['course'].get()+'  '+vars['group'].get())
             note('答题顺序  题库'+(' → DeepSeek' if vars['cloud'].get() else ''))
             note('首次使用请保留默认预览。进入「课程」后点击「读取当前页」，检查名称和进度，再点「开始 / 续跑」。')
-            note('预览仍会播放视频。视频弹题和讨论可以单独开启提交。作业、测验和考试请手动处理。保持手机亮屏和学习通在前台。')
+            note('视频弹题、可重试章节测验和讨论分别开启。独立作业、正式考试和仅剩一次的任务请手动处理。')
             note('点击「停止」后等状态恢复为就绪再拔线。题库可在「正确答案库」导出。')
         if i:button(actions,'上一步',lambda:show(i-1))
         def forward():

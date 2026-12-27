@@ -4,10 +4,30 @@ import shutil,uuid,io
 from PIL import Image,ImageChops
 PKG='com.chaoxing.mobile'
 IME='com.android.adbkeyboard/.AdbIME'
-ASSESSMENT=re.compile(r'作业|考试|测验|测试|试卷|测评|考核|考卷|答题卡|随堂练习|章节练习|课后练习|限时答题|交卷|quiz|exam\b|homework|assignment',re.I)
-LIMIT=re.compile(r'限时作答|开始计时|倒计时|剩余.{0,6}次数|(?:作答|答题|提交|重试)次数|(?:仅|只|限|最多|剩余|还有).{0,10}[一二三四五\d]+次|(?:提交|作答)后.{0,6}(?:不可|不能|不允许)|(?:一次|1次)(?:机会|作答|提交|答题)|不可重考|不可重做')
+FORMAL=re.compile(r'作业|考试|试卷|考核|考卷|答题卡|限时答题|交卷|exam\b|homework|assignment',re.I)
+PRACTICE=re.compile(r'测验|测试|测评|随堂练习|章节练习|课后练习|quiz',re.I)
+LIMIT=re.compile(r'限时作答|开始计时|倒计时|最后[一1]次|不得重|(?:不允许|不能|不支持|不可|无法|禁止).{0,6}(?:重|再|修改)|(?:提交|作答)后.{0,6}(?:不可|不能|不允许)|(?:仅|只|限|最多|剩余|还有|剩|可|共|允许|机会|次数).{0,8}(?<![\d十])[零一01]次|(?<![\d十])[01一零]次(?:机会|作答|提交|答题)|(?:作答|答题|提交|重试|剩余|尝试)次数[:为]?[01一零](?![\d十])|(?:次数|机会)[:为]?\d+/1(?!\d)')
+def compact(t):return re.sub(r'\s+','',unicodedata.normalize('NFKC',t))
+def chapter_number(t):
+    m=re.match(r'^\s*(\d+(?:\.\d+)+)(?![\d.])',t)
+    return m[1] if m else ''
+def retry_status(texts):
+    """Only instructions and status labels count. A total allowance isn't a remaining count."""
+    allowed=False
+    for text in texts:
+        t=compact(text)
+        if LIMIT.search(t):return 'blocked'
+        if re.search(r'次数不限|不限次数|无限次|不限次|可(?:以)?(?:多次|重复|重新)(?:提交|作答|答题|练习)|可重做|允许重试|允许重做|可重试',t):allowed=True
+        for m in re.finditer(r'(?:剩余|还可|还有|剩)(?:可)?(?:答题|提交|作答|重试|尝试)?(?:次数)?[:为]?(\d+|[零一二两三四五六七八九十])(?:次|$)',t):
+            if m[1] in ('0','1','一','零'):return 'blocked'
+            allowed=True
+    return 'allowed' if allowed else 'unknown'
 def assessment_name(name):
-    return bool(ASSESSMENT.search(re.sub(r'\s+','',name)))
+    return bool(FORMAL.search(compact(name)) or PRACTICE.search(compact(name)))
+def skip_row(name,confirmed=''):
+    t=compact(name)
+    if FORMAL.search(t) or LIMIT.search(t):return True
+    return bool(PRACTICE.search(t) and retry_status([t])!='allowed' and not (confirmed and chapter_number(name)==confirmed))
 def adb():
     for p in (os.getenv('ADB'),shutil.which('adb'),Path(os.environ['LOCALAPPDATA'])/'Android/Sdk/platform-tools/adb.exe',Path(sys.executable).parent/'platform-tools/adb.exe',ASSET/'adb.exe'):
         if p and Path(p).is_file():return p
@@ -39,16 +59,33 @@ class Page:
         m=re.search(r'已完成任务点数\s*(\d+)\s*总任务点数\s*(\d+)',' '.join(self.text))
         if m:return [int(x) for x in m.groups()]
         if self.val('tv_job_total_count'):return [int(re.search(r'\d+',self.val(k))[0]) for k in ('tv_job_unfinish_count','tv_job_total_count')]
-    def chapters(self):
-        return [n for n in self.pending_rows() if not assessment_name(n.t)]
+    def chapters(self,confirmed=''):
+        return [n for n in self.pending_rows() if not skip_row(n.t,confirmed)]
     def pending_rows(self):
         return [n for n in self.nodes if re.match(r'^\d+(?:\.\d+)+',n.t) and '章节任务点' in n.t and n.on and n.b-n.y>55]
+    def chapter_quiz(self):
+        name=self.val('tv_chapter_name')
+        if not self.app or not name or self.val('toolbar_tv_title')!='章节' or '章节测验' not in self.text:return False
+        if self.id('cvPlayer') or FORMAL.search(compact(name)):return False
+        if any(t in ('开始答题','继续答题','考试须知','作业详情','作业报告','提交试卷','开始考试') or t.startswith('答题卡') for t in self.text):return False
+        return bool(self.quiz() and ('由此作答' in self.text or '已批阅' in self.text))
+    def quiz_status(self):
+        # Don't infer permission from the question stem or an answer option.
+        header=[]
+        for t in self.text:
+            if re.fullmatch(r'\d+\.',t):break
+            header.append(t)
+        if self.restricted():return 'blocked'
+        return retry_status(header)
     def restricted(self):
-        titles=(self.val('toolbar_tv_title'),self.val('tv_chapter_name'),self.val('title'))
-        if any(assessment_name(t) for t in titles):return True
-        if any(LIMIT.search(re.sub(r'\s+','',t)) for t in self.text):return True
-        if any(re.fullmatch(r'(?:开始答题|继续答题|开始考试|答题卡.*|章节测验|章节测试|由此作答|确认提交[吗？?]*|.*交卷[吗？?]*|提交试卷|作业报告|作业详情|修改答案|考试须知|共\d+题第\d+题)',re.sub(r'\s+','',t)) for t in self.text):return True
         if self.id('tv_sub_index') or self.progress():return False
+        titles=(self.val('toolbar_tv_title'),self.val('tv_chapter_name'),self.val('title'))
+        if any(FORMAL.search(compact(t)) for t in titles):return True
+        if any(LIMIT.search(compact(t)) for t in self.text):return True
+        if self.chapter_quiz():return False
+        if PRACTICE.search(compact(self.val('tv_chapter_name'))) and self.get('播放'):return True
+        if any(PRACTICE.search(compact(t)) for t in titles) and not self.id('tv_chapter_name') and not self.id('cvPlayer'):return True
+        if any(re.fullmatch(r'(?:开始答题|继续答题|开始考试|答题卡.*|章节测验|章节测试|由此作答|确认提交[吗？?]*|.*交卷[吗？?]*|提交试卷|作业报告|作业详情|修改答案|考试须知|共\d+题第\d+题)',re.sub(r'\s+','',t)) for t in self.text):return True
         if not self.id('cvPlayer') and any(t in ('提交','交卷','作业','考试','测验') for t in self.text):return True
         return False
     def video_quiz(self):

@@ -84,6 +84,7 @@ class Boundaries(unittest.TestCase):
             app.bank.save(Path(d)/'settings.json',dict(submit=True,submit_video=True,discussion=True,correct=True,max_score=2))
             cfg=app.settings()
             self.assertFalse(cfg['submit_video'] or cfg['discussion'])
-            self.assertFalse({'submit','correct','max_score'} & cfg.keys())
+            self.assertNotIn('submit',cfg)
+            self.assertFalse(cfg['submit_quiz'] or cfg['correct'] or cfg['max_score'] or cfg['retryable_chapter'])
 
 if __name__=='__main__':unittest.main()

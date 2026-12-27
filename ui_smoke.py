@@ -17,7 +17,7 @@ class Hidden(real):
         assert not any('作业' in b.cget('text') for b in buttons)
         toggles=[w.cget('text') for w in descendants(self) if w.winfo_class()=='TCheckbutton']
         assert '提交视频弹题' in toggles
-        assert not any('测验' in t or '修正' in t for t in toggles)
+        assert '提交可重试测验' in toggles and '允许修正一次错题' in toggles
         for expected in ['读取手机上的课程','验证并加密保存','保存并进入课程']:
             next(w for w in descendants(self) if w.winfo_class()=='TButton' and w.cget('text')=='下一步').invoke()
             self.update_idletasks()

@@ -1,12 +1,18 @@
 from engine import *
 import argparse,threading,queue,traceback
+SESSION={'submit_video','submit_quiz','correct','retryable_chapter','max_score','discussion','data'}
+def quiz_settings(c):
+    c['retryable_chapter']=c['retryable_chapter'].strip()
+    if c['retryable_chapter'] and not re.fullmatch(r'\d+(?:\.\d+)+',c['retryable_chapter']):raise ValueError('请填写一个完整章节号，例如 2.5')
+    c['max_score']=float(c['max_score'] or 0)
+    if not 0<=c['max_score']<float('inf'):raise ValueError('每题满分未知时填 0')
 def selected(c):return Store(c['course'],c.get('group',''))
 def settings():
     file=HOME/'settings.json'
     defaults=dict(DEFAULT,group='')
     saved=bank.read(file) if file.exists() else {}
     # Session authorizations are never inherited, including from older releases.
-    return {k:v if k in ('submit_video','discussion','data') else saved.get(k,v)
+    return {k:v if k in SESSION else saved.get(k,v)
             for k,v in defaults.items()}
 def gui():
     import tkinter as tk
@@ -46,7 +52,14 @@ def gui():
     ttk.Label(main,text='在手机打开「我的课程」或课程章节目录。只有一台设备时可留空序列号。').pack(anchor='w',pady=5)
     r=row(main);check(r,'优先 2 倍速','speed');check(r,'允许移动流量','data')
     r=row(main);check(r,'提交视频弹题','submit_video');check(r,'发布讨论回复','discussion')
-    ttk.Label(main,text='作业、测验和考试请手动处理。仅在播放器内处理视频弹题。输入中文时可临时安装 ADB Keyboard。',wraplength=700).pack(anchor='w',pady=6)
+    check(r,'提交可重试测验','submit_quiz');check(r,'允许修正一次错题','correct')
+    r=row(main)
+    for label,k in [('可重试章节号','retryable_chapter'),('每题满分（未知填 0）','max_score')]:
+        ttk.Label(r,text=label).pack(side='left',padx=(0,6))
+        ttk.Entry(r,textvariable=vars[k],width=10).pack(side='left',padx=(0,18))
+    ttk.Label(main,text='仅在已核实可重试、页面未显示次数时填写章节号（如 2.5）。仅剩一次时暂停。作业和考试请手动处理。',wraplength=715).pack(anchor='w')
+    for field in ('course','group','serial'):
+        vars[field].trace_add('write',lambda *_:vars['retryable_chapter'].set(''))
     r=row(main)
     ev=threading.Event();events=queue.Queue();active=[False]
     def log(s):events.put(str(s))
@@ -56,7 +69,8 @@ def gui():
         if not c['course']:raise ValueError('请填写课程全名')
         c['interval']=max(5,min(60,int(c['interval'])));c['threshold']=float(c['threshold'])
         if not 0<c['threshold']<=1:raise ValueError('阈值应大于 0 且不超过 1')
-        bank.save(HOME/'settings.json',{k:v for k,v in c.items() if k not in ('submit_video','discussion','data')})
+        quiz_settings(c)
+        bank.save(HOME/'settings.json',{k:v for k,v in c.items() if k not in SESSION})
         return c
     def job(fn):
         if active[0]:return log('已有任务在运行')
@@ -79,11 +93,11 @@ def gui():
     check(row(models),'题库未命中时调用 DeepSeek 官方 API','cloud')
     ttk.Label(models,text='API Key 在使用向导第 3 步配置。选择题使用高强度推理并独立复核。').pack(anchor='w')
     r=row(models)
-    btn(r,'保存设置',lambda:job(lambda c:log('已保存。视频弹题、讨论和流量授权每次启动重置。')),True)
+    btn(r,'保存设置',lambda:job(lambda c:log('已保存。提交、修正、章节号、满分和流量设置仅本次有效。')),True)
     def unlock():
         if active[0]:return log('请先停止运行')
         s=selected(config())
-        keys=[k for k,v in s.db.execute('SELECT k,v FROM state') if (k=='popup' and v!='null') or (k.startswith('discussion:') and json.loads(v)=='pending')]
+        keys=[k for k,v in s.db.execute('SELECT k,v FROM state') if (k=='popup' and v!='null') or (k.startswith(('exam:','discussion:')) and json.loads(v)=='pending')]
         if not keys:return log('没有待核对的提交')
         if messagebox.askyesno('核对提交',f'本课程有 {len(keys)} 条提交结果不明确。请先在手机上逐项检查。确认均未成功，并允许下次重新尝试？'):
             for k in keys:s.set(k,None)
@@ -133,18 +147,22 @@ def main():
     if len(sys.argv)==1:return gui()
     parser=argparse.ArgumentParser(allow_abbrev=False);parser.add_argument('action',choices=['inspect','run','probe','export','restore','devices','replay'])
     parser.add_argument('--course');parser.add_argument('--serial');parser.add_argument('--out',required=True);parser.add_argument('--input');parser.add_argument('--submit-video',action='store_true');parser.add_argument('--discussion',action='store_true');parser.add_argument('--data',action='store_true')
+    parser.add_argument('--retryable-chapter');parser.add_argument('--submit-quiz',action='store_true')
+    parser.add_argument('--correct',action='store_true');parser.add_argument('--max-score',type=float)
     a=parser.parse_args();cfg=settings()
     cfg.update({k:v for k,v in vars(a).items() if k in cfg and v is not None})
     dest=Path(a.out);dest.parent.mkdir(parents=True,exist_ok=True)
     def log(s):
         with dest.open('a',encoding='utf8') as f:f.write(str(s)+'\n')
     try:
+        quiz_settings(cfg)
         if a.action=='devices':log(devices())
         elif a.action=='restore':Phone(cfg['serial']).restore();log('恢复完成')
         elif a.action=='export':selected(cfg).export(dest)
         elif a.action=='replay':
             p=Page(Path(a.input).read_bytes());s=selected(cfg)
-            log(json.dumps({'progress':p.progress(),'questions':[{'q':x['q'],'answer':s.find(x['q'])} for x in p.quiz() if p.video_quiz()]},ensure_ascii=False))
+            allowed=p.video_quiz() or (p.chapter_quiz() and not p.restricted())
+            log(json.dumps({'progress':p.progress(),'questions':[{'q':x['q'],'answer':s.find(x['q'])} for x in p.quiz() if allowed]},ensure_ascii=False))
         elif a.action=='probe':
             s=selected(cfg);log(solve(s,bank.read(a.input),cfg,log))
         else:Engine(cfg,log).start(a.action=='inspect')

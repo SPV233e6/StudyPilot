@@ -47,15 +47,6 @@ if files:
     assert pages[341].quiz()[2]['chosen']==set('ABD')
     assert pages[243].quiz()[2]['options']['A'].on==False
     assert pages[197].val('tvTitle') and pages[197].val('etReplyText')=='评论主贴'
-    test=Store('评分测试')
-    grade(pages[343],test,['sample.xml'])
-    assert not test.rows()
-    test.set('max:'+pages[343].val('tv_chapter_name'),2)
-    grade(pages[343],test,['sample.xml'])
-    assert len(test.rows())==5
-    grade(pages[250],test,['sample.xml'])
-    assert len(test.rows())==5
-    print('PASS: verified-only promotion, reordered choices, low-confidence fallback, archived pages, partial visibility and scoring')
-    test.db.close()
+    print('PASS: verified-only promotion, reordered choices, archived pages and visibility')
 s.db.close()
 tmp.cleanup()

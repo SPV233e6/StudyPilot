@@ -100,7 +100,7 @@ def cloud(prompt,cfg):
     raise RuntimeError('请在使用向导中填写并验证 DeepSeek API Key')
 def parse(s):
     return json.loads(s[s.index('{'):s.rindex('}')+1])
-DEFAULT=dict(cloud_model='deepseek-v4-flash',cloud=True,speed=True,data=False,submit=False,discussion=False,threshold=0.8,course='人工智能导论',serial='',interval=32)
+DEFAULT=dict(cloud_model='deepseek-v4-flash',cloud=True,speed=True,data=False,submit_video=False,discussion=False,threshold=0.8,course='人工智能导论',serial='',interval=32)
 
 def metric_check(q):
     """Only unambiguous binary precision examples with explicit positive counts."""

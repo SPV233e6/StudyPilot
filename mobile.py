@@ -4,6 +4,10 @@ import shutil,uuid,io
 from PIL import Image,ImageChops
 PKG='com.chaoxing.mobile'
 IME='com.android.adbkeyboard/.AdbIME'
+ASSESSMENT=re.compile(r'作业|考试|测验|测试|试卷|测评|考核|考卷|答题卡|随堂练习|章节练习|课后练习|限时答题|交卷|quiz|exam\b|homework|assignment',re.I)
+LIMIT=re.compile(r'限时作答|开始计时|倒计时|剩余.{0,6}次数|(?:作答|答题|提交|重试)次数|(?:仅|只|限|最多|剩余|还有).{0,10}[一二三四五\d]+次|(?:提交|作答)后.{0,6}(?:不可|不能|不允许)|(?:一次|1次)(?:机会|作答|提交|答题)|不可重考|不可重做')
+def assessment_name(name):
+    return bool(ASSESSMENT.search(re.sub(r'\s+','',name)))
 def adb():
     for p in (os.getenv('ADB'),shutil.which('adb'),Path(os.environ['LOCALAPPDATA'])/'Android/Sdk/platform-tools/adb.exe',Path(sys.executable).parent/'platform-tools/adb.exe',ASSET/'adb.exe'):
         if p and Path(p).is_file():return p
@@ -36,12 +40,29 @@ class Page:
         if m:return [int(x) for x in m.groups()]
         if self.val('tv_job_total_count'):return [int(re.search(r'\d+',self.val(k))[0]) for k in ('tv_job_unfinish_count','tv_job_total_count')]
     def chapters(self):
+        return [n for n in self.pending_rows() if not assessment_name(n.t)]
+    def pending_rows(self):
         return [n for n in self.nodes if re.match(r'^\d+(?:\.\d+)+',n.t) and '章节任务点' in n.t and n.on and n.b-n.y>55]
+    def restricted(self):
+        titles=(self.val('toolbar_tv_title'),self.val('tv_chapter_name'),self.val('title'))
+        if any(assessment_name(t) for t in titles):return True
+        if any(LIMIT.search(re.sub(r'\s+','',t)) for t in self.text):return True
+        if any(re.fullmatch(r'(?:开始答题|继续答题|开始考试|答题卡.*|章节测验|章节测试|由此作答|确认提交[吗？?]*|.*交卷[吗？?]*|提交试卷|作业报告|作业详情|修改答案|考试须知|共\d+题第\d+题)',re.sub(r'\s+','',t)) for t in self.text):return True
+        if self.id('tv_sub_index') or self.progress():return False
+        if not self.id('cvPlayer') and any(t in ('提交','交卷','作业','考试','测验') for t in self.text):return True
+        return False
+    def video_quiz(self):
+        if self.restricted() or not self.app:return False
+        player=self.id('cvPlayer')
+        if not player or not player.on or not self.id('land_start'):return False
+        controls=[n for n in self.all if n.on and n.id in ('videoquiz-submit','videoquiz-continue')]
+        return (len(controls)==1 and all(n.n.get('package')==PKG for n in (player,self.id('land_start'),controls[0]))
+                and controls[0].n.get('enabled')=='true' and len(self.quiz())==1)
     def tasks(self):
         done=False
         for n in self.nodes:
             if n.t in ('任务点','任务点已完成'):done=n.t.endswith('已完成')
-            if n.t in ('播放','手机端讨论','章节测验'):yield n,done
+            if n.t in ('播放','手机端讨论'):yield n,done
     def quiz(self):
         a=self.nodes
         heads=[i for i,n in enumerate(a) if re.fullmatch(r'\[(单选题|多选题|判断题|简答题|填空题)\]',n.t)]
